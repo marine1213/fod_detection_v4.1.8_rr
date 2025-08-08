@@ -1,0 +1,6 @@
+Error in tracking processing: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "/media/niacctv/DataYolov8/Projects/TensorRT/Lightweight/fod_detection_v4.1.6_roundrobin/modules/simple_ui_manager.py", line 435, in tracking_frames
+    detection_id = f"{detection.get('class')}_{detection.get('box')[0]}_{detection.get('box')[1]}"
+TypeError: 'NoneType' object is not subscriptable
+

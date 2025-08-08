@@ -1,0 +1,23 @@
+# Convert the model with FP16 precision (recommended)
+python scripts/convert_to_tensorrt.py --model models/best_camfod_ford_1007_2025.pt --precision fp16
+
+# Or use FP32 for higher accuracy but slower speed
+python tools/convert_to_tensorrt.py --model models/best_camfod_ford_1007_2025.pt --precision fp32
+
+# For even faster inference with some accuracy loss
+python tools/convert_to_tensorrt.py --model models/FOD-A.pt --precision int8
+
+
+NIATELEGRAM
+8151730241:AAHEKbx7vn-cSIp5S8pz8ksdCzbzYFr3DWc
+-2462420011
+Thread_ID : 2
+
+pip install reportlab matplotlib
+
+
+
+# GPS and image geotagging requirements
+pyserial>=3.5
+piexif>=1.1.3
+pillow>=8.0.0

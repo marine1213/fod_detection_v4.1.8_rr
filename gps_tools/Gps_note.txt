@@ -1,0 +1,26 @@
+
+1. Fix Permissions Issues (Most Common Problem)
+Run the permission setup script as root:
+# Copy the script to a file
+sudo chmod +x setup_permissions.sh
+sudo ./setup_permissions.sh
+
+# You may need to reboot after running this script
+sudo reboot
+
+
+2. Test the GPS Connection Independently
+Use the standalone diagnostic tools to verify that the GPS module works correctly:
+# Run the basic test
+python tools/test_gps.py
+
+# Run the detailed diagnostic
+python tools/gps_diagnostic.py
+
+
+Check the module manually:
+# Access the module directly to verify it responds to commands
+sudo minicom -D /dev/ttyUSB2 -b 115200
+# Then type AT and press Enter
+# Type AT+CGPS=1 to enable GPS
+# Type AT+CGPSINFO to get GPS info
